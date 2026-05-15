@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "EasyTab - Freshchat Formatter",
+  "version": "1.2.0",
+  "description": "Automates the tabulation of Freshchat tickets to Google Sheets.",
+  "icons": {
+    "16": "assets/icon.png",
+    "48": "assets/icon.png",
+    "128": "assets/icon.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "assets/icon.png",
+      "48": "assets/icon.png",
+      "128": "assets/icon.png"
+    },
+    "default_title": "Open EasyTab"
+  },
+  "options_page": "options.html",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.freshchat.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://*.freshchat.com/*"],
+      "js": ["scripts/data.js", "scripts/content.js"],
+      "css": ["styles/style.css"]
+    }
+  ]
+}

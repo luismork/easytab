@@ -1,0 +1,103 @@
+/* Clean and corporate default font */
+#easyTab-modal {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Label Styles */
+#easyTab-modal label {
+    display: block;
+    font-weight: 600;
+    color: #4a4a4a;
+    margin-bottom: 5px;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Input and Textarea Styles */
+#easyTab-modal input,
+#easyTab-modal textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d1d1d1;
+    border-radius: 6px;
+    box-sizing: border-box; /* Ensures padding doesn't break the width */
+    font-size: 14px;
+    transition: all 0.3s ease;
+    background-color: #fdfdfd;
+}
+
+/* Effect when the user clicks on the field (Focus) using the brand color */
+#easyTab-modal input:focus,
+#easyTab-modal textarea:focus {
+    outline: none;
+    border-color: #00d2b4;
+    box-shadow: 0 0 0 3px rgba(0, 210, 180, 0.15);
+    background-color: #ffffff;
+}
+
+/* Disabled inputs */
+#easyTab-modal input:disabled {
+    background-color: #f0f0f0;
+    cursor: not-allowed;
+}
+
+/* Main Submit Button */
+#submitBtn {
+    background-color: #00d2b4 !important;
+    color: white !important;
+    border-radius: 6px !important;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+#submitBtn:hover {
+    background-color: #00b59a !important; /* Slightly darker shade for hover */
+}
+
+#submitBtn:active {
+    transform: scale(0.98);
+}
+
+/* Cancel Button */
+#closeModalBtn {
+    background-color: #f1f1f1 !important;
+    color: #555 !important;
+    border-radius: 6px !important;
+    border: 1px solid #d1d1d1 !important;
+    transition: background-color 0.3s;
+}
+
+#closeModalBtn:hover {
+    background-color: #e2e2e2 !important;
+}
+
+/* Divider line */
+#easyTab-modal hr {
+    border: 0;
+    border-top: 1px solid #eee;
+}
+
+/* Validation Error Class */
+.easy-error {
+    border: 2px solid #e74c3c !important;
+    background-color: #fdf2f2 !important;
+}
+
+/* Standardized Button Container */
+.easy-btn-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.easy-btn-container button {
+    flex: 1;
+    padding: 10px 0;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s ease;
+}
